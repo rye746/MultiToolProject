@@ -1,0 +1,14 @@
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\StringReverser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\StringReverser.AssemblyInfoInputs.cache
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\StringReverser.AssemblyInfo.cs
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\StringReverser.csproj.CoreCompileInputs.cache
+C:\Users\rustu\StringReverser\bin\Debug\net9.0\StringReverser.exe
+C:\Users\rustu\StringReverser\bin\Debug\net9.0\StringReverser.deps.json
+C:\Users\rustu\StringReverser\bin\Debug\net9.0\StringReverser.runtimeconfig.json
+C:\Users\rustu\StringReverser\bin\Debug\net9.0\StringReverser.dll
+C:\Users\rustu\StringReverser\bin\Debug\net9.0\StringReverser.pdb
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\StringReverser.dll
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\refint\StringReverser.dll
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\StringReverser.pdb
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\StringReverser.genruntimeconfig.cache
+C:\Users\rustu\StringReverser\obj\Debug\net9.0\ref\StringReverser.dll
