@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StringReverser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+628cd95c57189f49455fbd35167416d7bf8fdff4")]
 [assembly: System.Reflection.AssemblyProductAttribute("StringReverser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StringReverser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
